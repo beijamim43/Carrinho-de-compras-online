@@ -1,0 +1,113 @@
+:root {
+    --bg-color: #f0f8ff;
+    --container-bg: #ffffff;
+    --card-bg: #faf0e6;
+    --primary-color: #add8e6;
+    --primary-text: #333333;
+    --secondary-text: #555555;
+    --border-color: #dcdcdc;
+    --button-hover: #b0c4de;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--primary-text);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: var(--container-bg);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+}
+
+.hidden {
+    display: none;
+}
+
+h1, h2 {
+    color: var(--primary-text);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+p {
+    color: var(--secondary-text);
+    line-height: 1.6;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: var(--primary-text);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+}
+
+#product-list .product-item,
+#cart-items .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+#product-list .product-item:last-child,
+#cart-items .cart-item:last-child {
+    border-bottom: none;
+}
+
+.item-info {
+    flex-grow: 1;
+}
+
+#login-feedback {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#cart-total {
+    font-size: 1.2em;
+}
+
+#order-summary {
+    padding: 10px;
+    background-color: var(--bg-color);
+    border-left: 4px solid var(--primary-color);
+}

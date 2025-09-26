@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login-container" class="container">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Usuário" autocomplete="username">
+    <input type="password" id="password" placeholder="Senha" autocomplete="current-password">
+    <button id="login-btn">Entrar</button>
+    <p id="login-feedback"></p>
+</div>
+
+<div id="store-container" class="container hidden">
+    <header>
+        <h1>Nossa Loja Online</h1>
+        <p>Bem-vindo(a), <span id="user-display"></span>!</p>
+    </header>
+
+    <div id="search-section" class="card">
+        <h2>Buscar Produtos</h2>
+        <input type="text" id="search-input" placeholder="Digite o nome do produto">
+        <button id="search-btn">Buscar</button>
+    </div>
+
+    <div id="products-section" class="card">
+        <h2>Produtos Disponíveis</h2>
+        <div id="product-list"></div>
+    </div>
+
+    <div id="cart-section" class="card">
+        <h2>Meu Carrinho</h2>
+        <div id="cart-items">
+            <p>Seu carrinho está vazio.</p>
+        </div>
+        <p>Total: <strong id="cart-total">R$ 0.00</strong></p>
+        <button id="checkout-btn">Finalizar Compra</button>
+    </div>
+
+    <div id="order-summary-section" class="card hidden">
+        <h2>Resumo do Pedido</h2>
+        <div id="order-summary"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
